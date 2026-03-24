@@ -1,0 +1,79 @@
+%!TEX program = xelatex
+\documentclass[a4paper,10pt]{article}
+
+% ── Packages ──────────────────────────────────────────────────────────────────
+\usepackage[a4paper, top=18mm, bottom=18mm, left=18mm, right=18mm]{geometry}
+\usepackage{fontspec}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{hyperref}
+\usepackage{multicol}
+\usepackage{paracol}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{microtype}
+\usepackage{setspace}
+\usepackage{parskip}
+\usepackage{etoolbox}
+\sloppy
+
+% ── Fonts ─────────────────────────────────────────────────────────────────────
+% \setmainfont{DejaVu Sans}[
+%   BoldFont    = DejaVu Sans Bold,
+%   ItalicFont  = DejaVu Sans Oblique,
+% ]
+\setmainfont{Montserrat}[
+  BoldFont    = Montserrat Bold,
+  ItalicFont  = Montserrat Alternates,
+]
+
+% ── Colors ────────────────────────────────────────────────────────────────────
+\definecolor{accent}{HTML}{C0392B}      % red used for company names / links
+\definecolor{jobs}{HTML}{151515}
+\definecolor{bluelink}{HTML}{1155cc}
+\definecolor{darkgray}{HTML}{333333}
+\definecolor{midgray}{HTML}{666666}
+\definecolor{lightgray}{HTML}{999999}
+\definecolor{rulecol}{HTML}{151515}
+\definecolor{skillcol}{HTML}{90EE90}    % skill tag color (matches original)
+
+% ── Hyperlinks ────────────────────────────────────────────────────────────────
+\hypersetup{colorlinks=true, urlcolor=bluelink, linkcolor=bluelink}
+
+% ── No page numbers ───────────────────────────────────────────────────────────
+\pagestyle{empty}
+
+% ── Section styling ───────────────────────────────────────────────────────────
+\titleformat{\section}
+  {\large\bfseries\color{darkgray}}
+  {}{0em}{}
+  [\vspace{-4pt}\textcolor{rulecol}{\rule{\linewidth}{0.5pt}}]
+\titlespacing{\section}{0pt}{14pt}{6pt}
+
+% ── List styling ──────────────────────────────────────────────────────────────
+\setlist[itemize,1]{
+  leftmargin=16pt, itemsep=2pt, topsep=3pt, parsep=0pt,
+  label={\textbullet}
+}
+\setlist[itemize,2]{
+  leftmargin=24pt, itemsep=1pt, topsep=1pt, parsep=0pt,
+  label={--}
+}
+
+% ── Helpers ───────────────────────────────────────────────────────────────────
+\input{newcommands}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\begin{document}
+
+\input{structure/header}
+\input{structure/about}
+\input{structure/skills}
+\input{structure/work_experience}
+\input{structure/education}
+\input{structure/languages}
+
+\end{document}

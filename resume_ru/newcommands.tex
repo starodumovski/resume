@@ -1,0 +1,28 @@
+% Company row:  \company{Name}{Period}{Duration}{Role}{Department}{Stack}
+\newcommand{\company}[6]{
+  \vspace{4pt}
+    {\bfseries\color{jobs}#1}\hfill{\small\color{lightgray}#2}\\[-2pt]
+    {\small\color{midgray}#4}\hfill{\small\color{lightgray}#3}\\[-2pt]
+    {\small\color{midgray}#5}\\[-2pt]
+    {\small\color{skillcol}#6}
+}
+
+% Education row:  \edu{Name}{Period}{Info}
+\newcommand{\edu}[3]{
+    {\bfseries\color{jobs}#1}\hfill{\small\color{lightgray}#2}\\[-2pt]
+    {\small\color{midgray}#3}\\[-2pt]
+}
+
+% Skill line in Skills section
+\newcommand{\skill}[1]{
+    {\small\color{darkgray}#1}
+}
+
+\newcommand{\blockname}[1]{
+    \textcolor{rulecol}{\rule{\linewidth}{0.5pt}}
+    \ifstrempty{#1}{}{
+        \begin{center}
+            {\large\bfseries\color{darkgray}#1}
+        \end{center}
+  }
+}

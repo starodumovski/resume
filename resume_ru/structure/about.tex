@@ -1,0 +1,24 @@
+\begin{minipage}[t]{0.25\linewidth}
+  \vspace{0pt}
+  % Photo placeholder – replace path with actual image if available
+  % \begin{tikzpicture}
+  %   \draw[rounded corners=6pt, fill=lightgray!30, draw=rulecol, line width=0.8pt]
+  %     (0,0) rectangle (3.6cm,4.5cm);
+  %   \node[color=midgray, font=\small] at (1.8cm,2.25cm) {Фото};
+  % \end{tikzpicture}
+  \begin{tikzpicture}
+  \clip[rounded corners=6pt] (0,0) rectangle (4cm,4cm);
+  \node[anchor=south west, inner sep=0] at (0,0)
+    {\includegraphics[width=4cm, height=4cm, keepaspectratio=false]{photo.png}};
+\end{tikzpicture}
+\end{minipage}%
+\hspace{0.04\linewidth}
+\begin{minipage}[t]{0.75\linewidth}
+  \vspace{4pt}
+  {\bfseries\color{darkgray} Обо мне}\\[6pt]
+  {\small\color{darkgray}
+    Мотивирован на поиск новых решений и оптимизацию процессов.\\
+    Быстро адаптируюсь к новой рабочей среде и новым технологиям.\\
+    Всегда довожу задачи до результата.
+  }
+\end{minipage}
